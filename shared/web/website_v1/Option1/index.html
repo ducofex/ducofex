@@ -8,37 +8,47 @@
 <meta name="description" content="Catalog-first Ducofex landing page for CNC machines, fabrication solutions, partner opportunities, and future-ready manufacturing services.">
 <link rel="icon" type="image/png" href="images/brand/akrep.png">
 <link rel="apple-touch-icon" href="images/brand/akrep.png">
+
+<!-- Font: Using system font stack for Apple-like look -->
 <link href="style.css" rel="stylesheet">
-<link href="css/themetypo.css" rel="stylesheet">
 <link href="css/bootstrap.css" rel="stylesheet">
-<link href="css/color.css" rel="stylesheet">
 <link href="css/font-awesome.min.css" rel="stylesheet">
-<link href="css/widget.css" rel="stylesheet">
-<link href="css/responsive.css" rel="stylesheet">
 <link href="css/ducofex-theme.css" rel="stylesheet">
 <link href="js/dl-menu/component.css" rel="stylesheet">
-<!--[if lt IE 9]>
-  <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
-  <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
-<![endif]-->
+
+<!-- GSAP, ScrollTrigger, Lenis, Three.js, Anime.js CDNs -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.27/bundled/lenis.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+
 </head>
-<body id="top">
+<body id="top" class="dark-theme">
+
+<!-- 3D Canvas Background -->
+<div id="canvas-container" class="webgl-canvas-container"></div>
+
 <div class="wrapper kode-header-class-3">
     <header class="header-3 ducofex-shell">
         <div class="container">
             <div class="logo-container">
-                <div class="row">
-                    <div class="col-md-3">
+                <div class="row header-row">
+                    <div class="col-md-3 logo-col">
                         <div class="logo">
                             <a href="index.html"><img src="images/brand/ducofex-transparent.png" alt="Ducofex Industries"></a>
                         </div>
                     </div>
-                    <div class="col-md-9">
+                    <div class="col-md-9 nav-col">
                         <div class="top-strip">
                             <div class="pull-left">
-                                <p data-i18n-tr="Gelişmiş CNC sistemleri, üretim çözümleri ve geleceğe hazır üretim araçları." data-i18n-en="Advanced CNC systems, fabrication solutions, and future-ready manufacturing tools.">Gelişmiş CNC sistemleri, üretim çözümleri ve geleceğe hazır üretim araçları.</p>
+                                <p data-i18n-tr="Gelişmiş CNC sistemleri." data-i18n-en="Advanced CNC systems.">Gelişmiş CNC sistemleri.</p>
                             </div>
                             <div class="top-strip-actions">
+                                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
+                                    <i class="fa fa-adjust"></i>
+                                </button>
                                 <a href="mailto:info@ducofex.com" class="pull-left">info@ducofex.com</a>
                                 <a href="https://www.youtube.com/@Ducofex" target="_blank" rel="noopener" class="ducofex-social-link">YouTube</a>
                                 <div class="ducofex-lang-switch" aria-label="Language switcher">
@@ -57,20 +67,6 @@
                                 <li><a href="partners.html" data-i18n-tr="İş Ortaklıkları" data-i18n-en="Partners">İş Ortaklıkları</a></li>
                                 <li><a href="about-us.html" data-i18n-tr="Hakkımızda" data-i18n-en="About">Hakkımızda</a></li>
                                 <li><a href="contact-us.html" data-i18n-tr="İletişim" data-i18n-en="Contact">İletişim</a></li>
-                                <li><a href="lokumai.html">LokumAI <span class="ducofex-nav-badge" data-i18n-tr="Yakında" data-i18n-en="Coming Soon">Yakında</span></a></li>
-                            </ul>
-                        </div>
-                        <div id="kode-responsive-navigation" class="dl-menuwrapper">
-                            <button class="dl-trigger" data-i18n-tr="Menüyü Aç" data-i18n-en="Open Menu">Menüyü Aç</button>
-                            <ul class="dl-menu">
-                                <li class="active"><a href="index.html" data-i18n-tr="Ana Sayfa" data-i18n-en="Home">Ana Sayfa</a></li>
-                                <li><a href="machines.html" data-i18n-tr="Makineler" data-i18n-en="Machines">Makineler</a></li>
-                                <li><a href="printing-3d.html" data-i18n-tr="3D Baskı" data-i18n-en="3D Printing">3D Baskı</a></li>
-                                <li><a href="printable-models.html" data-i18n-tr="Basılabilir Modeller" data-i18n-en="Printable Models">Basılabilir Modeller</a></li>
-                                <li><a href="partners.html" data-i18n-tr="İş Ortaklıkları" data-i18n-en="Partners">İş Ortaklıkları</a></li>
-                                <li><a href="about-us.html" data-i18n-tr="Hakkımızda" data-i18n-en="About">Hakkımızda</a></li>
-                                <li><a href="contact-us.html" data-i18n-tr="İletişim" data-i18n-en="Contact">İletişim</a></li>
-                                <li><a href="lokumai.html">LokumAI</a></li>
                             </ul>
                         </div>
                     </div>
@@ -79,81 +75,42 @@
         </div>
     </header>
 
-    <div class="kode-content">
-        <section class="ducofex-hero">
+    <div class="kode-content main-content-wrapper">
+        <section class="ducofex-hero gs-reveal">
             <div class="container">
                 <div class="row">
-                    <div class="col-md-7">
-                        <div class="ducofex-pill" data-i18n-tr="Ciddi üretim için CNC sistemleri" data-i18n-en="CNC systems built for serious production">CNC systems built for serious production</div>
-                        <h1 data-i18n-tr="Büyüyen atölyeler, üretim ekipleri ve iddialı endüstriyel iş ortakları için hassas makineler." data-i18n-en="Precision machines for growing workshops, production teams, and ambitious industrial partners.">Büyüyen atölyeler, üretim ekipleri ve iddialı endüstriyel iş ortakları için hassas makineler.</h1>
-                        <p style="max-width:60ch;" data-i18n-tr="Ducofex Industries, güvenilir CNC platformları, pratik üretim akışları ve müşteri talebiyle büyüyen geleceğe dönük hizmetler etrafında katalog odaklı bir üretim markası kuruyor." data-i18n-en="Ducofex Industries is building a catalog-first manufacturing brand around reliable CNC platforms, practical fabrication workflows, and future services that expand with customer demand.">Ducofex Industries, güvenilir CNC platformları, pratik üretim akışları ve müşteri talebiyle büyüyen geleceğe dönük hizmetler etrafında katalog odaklı bir üretim markası kuruyor.</p>
-                        <div class="caption-btns" style="margin-top:26px;">
+                    <div class="col-md-7 hero-text-col">
+                        <div class="ducofex-pill anime-element" data-i18n-tr="Hassas Üretim" data-i18n-en="Precision Manufacturing">Hassas Üretim</div>
+                        <h1 class="anime-title" data-i18n-tr="Endüstriyel standartta, tavizsiz CNC sistemleri." data-i18n-en="Industrial standard, uncompromising CNC systems.">Endüstriyel standartta, tavizsiz CNC sistemleri.</h1>
+                        <p class="anime-desc" style="max-width:55ch;" data-i18n-tr="Ducofex Industries, atölyeler ve üretim bantları için mühendislik harikası platformlar tasarlar. Estetik hilelere değil, saf performansa odaklanıyoruz." data-i18n-en="Ducofex Industries designs engineering marvels for workshops and production lines. We focus on pure performance, not aesthetic gimmicks.">Ducofex Industries, atölyeler ve üretim bantları için mühendislik harikası platformlar tasarlar. Estetik hilelere değil, saf performansa odaklanıyoruz.</p>
+                        <div class="caption-btns anime-btns">
                             <a class="ducofex-btn" href="machines.html" data-i18n-tr="Makineleri İncele" data-i18n-en="Review machines">Makineleri İncele</a>
                             <a class="ducofex-btn-secondary" href="contact-us.html" data-i18n-tr="Teklif İste" data-i18n-en="Request a quote">Teklif İste</a>
                         </div>
-
-                        <div style="margin-top:56px; padding-top:22px; border-top:1px solid var(--ducofex-line);">
-                            <div class="row" style="row-gap:18px;">
-                                <div class="col-sm-4">
-                                    <strong data-i18n-tr="Katalog odaklı" data-i18n-en="Catalog-first">Katalog odaklı</strong>
-                                    <p style="margin:10px 0 0;" data-i18n-tr="Uygunluk, ölçek ve sonraki adımlar için net makine yolları." data-i18n-en="Clear machine paths for fit, scale, and next steps.">Uygunluk, ölçek ve sonraki adımlar için net makine yolları.</p>
-                                </div>
-                                <div class="col-sm-4">
-                                    <strong data-i18n-tr="Güven odaklı" data-i18n-en="Trust-led">Güven odaklı</strong>
-                                    <p style="margin:10px 0 0;" data-i18n-tr="Şablon gösterisine değil, üretim değerine odaklanan mesajlaşma." data-i18n-en="Messaging anchored in manufacturing value, not template hype.">Şablon gösterisine değil, üretim değerine odaklanan mesajlaşma.</p>
-                                </div>
-                                <div class="col-sm-4">
-                                    <strong data-i18n-tr="Geleceğe hazır" data-i18n-en="Future-ready">Geleceğe hazır</strong>
-                                    <p style="margin:10px 0 0;" data-i18n-tr="3D baskı, basılabilir modeller ve LokumAI yönüyle uyumlu." data-i18n-en="Aligned with 3D printing, printable models, and LokumAI.">3D baskı, basılabilir modeller ve LokumAI yönüyle uyumlu.</p>
-                                </div>
-                            </div>
-                        </div>
                     </div>
-
-                    <div class="col-md-5">
-                        <div class="ducofex-card" style="padding:42px;">
-                            <div class="ducofex-pill" style="margin-bottom:18px;" data-i18n-tr="Bugün canlı olanlar" data-i18n-en="What exists today">Bugün canlı olanlar</div>
-                            <h3 style="margin-top:0;" data-i18n-tr="Ducofex’i doğru yoldan keşfedin." data-i18n-en="Start with the right path.">Ducofex’i doğru yoldan keşfedin.</h3>
-                            <p style="margin-bottom:18px;" data-i18n-tr="Eğer satın alma aşamasındaysanız makine kataloğu en net başlangıç noktasıdır. Özel ihtiyaçlar veya iş ortaklığı için doğrudan görüşme daha hızlı ilerler." data-i18n-en="If you are buying now, the machine catalog is the clearest entry point. For custom needs or partnerships, a direct conversation is faster.">Eğer satın alma aşamasındaysanız makine kataloğu en net başlangıç noktasıdır. Özel ihtiyaçlar veya iş ortaklığı için doğrudan görüşme daha hızlı ilerler.</p>
-                            <ul style="padding-left:20px; margin:0;">
-                                <li data-i18n-tr="Gen-1 ve Gen-2 için ayrı ürün sayfaları" data-i18n-en="Dedicated pages for Gen-1 and Gen-2">Gen-1 ve Gen-2 için ayrı ürün sayfaları</li>
-                                <li data-i18n-tr="Teklif ve proje görüşmeleri için doğrudan iletişim" data-i18n-en="Direct inquiry for quotes and project discussions">Teklif ve proje görüşmeleri için doğrudan iletişim</li>
-                                <li data-i18n-tr="CNC’yi tamamlayan yeni nesil hizmetler için şeffaf yol haritası" data-i18n-en="A transparent roadmap for next-generation services beyond CNC">CNC’yi tamamlayan yeni nesil hizmetler için şeffaf yol haritası</li>
-                            </ul>
-                            <p style="margin:22px 0 0;">
-                                <a href="partners.html" style="color:var(--ducofex-primary-strong); text-decoration:none;" data-i18n-tr="İş ortaklığı seçeneklerini incele →" data-i18n-en="Review partnership options →">İş ortaklığı seçeneklerini incele →</a>
-                            </p>
-                        </div>
-                    </div>
+                    <!-- Empty col for 3D model space -->
+                    <div class="col-md-5 hero-3d-spacer"></div>
                 </div>
             </div>
         </section>
 
-        <section class="ducofex-section ducofex-flagship-intro">
+        <section class="ducofex-section ducofex-manifesto gs-reveal">
             <div class="container">
-                <div class="row">
+                <div class="row manifesto-row">
                     <div class="col-md-6">
-                        <h2 style="margin-top:0; max-width:22ch;" data-i18n-tr="Ducofex ana sayfası artık bir vitrin değil, bir yönlendirme sayfası." data-i18n-en="This is not a showroom homepage. It’s a decision homepage.">Ducofex ana sayfası artık bir vitrin değil, bir yönlendirme sayfası.</h2>
-                        <p style="max-width:62ch;" data-i18n-tr="Hedef: ziyaretçiyi hızlıca doğru makine yoluna, doğru ürün sayfasına ve doğru ticari görüşmeye taşımak. Daha az blok, daha net ritim; daha fazla boşluk, daha az şablon gürültüsü." data-i18n-en="The goal is to move a visitor quickly into the right machine path, the right product page, and the right commercial conversation. Fewer blocks, clearer pacing; more whitespace, less template noise.">Hedef: ziyaretçiyi hızlıca doğru makine yoluna, doğru ürün sayfasına ve doğru ticari görüşmeye taşımak. Daha az blok, daha net ritim; daha fazla boşluk, daha az şablon gürültüsü.</p>
+                        <h2 data-i18n-tr="Gereksiz detaylar yok. Sadece işinize yarayan güç." data-i18n-en="No unnecessary details. Just the power you need.">Gereksiz detaylar yok. Sadece işinize yarayan güç.</h2>
                     </div>
                     <div class="col-md-6">
-                        <div class="ducofex-card" style="padding:42px;">
-                            <h3 style="margin-top:0;" data-i18n-tr="Nasıl çalışıyoruz" data-i18n-en="How we operate">Nasıl çalışıyoruz</h3>
-                            <div style="margin-top:18px; border-top:1px solid var(--ducofex-line); padding-top:18px;">
-                                <div class="row" style="row-gap:18px;">
-                                    <div class="col-sm-4">
-                                        <strong data-i18n-tr="Netlik" data-i18n-en="Clarity">Netlik</strong>
-                                        <p style="margin:10px 0 0;" data-i18n-tr="Her sayfa bir sonraki adımı açıkça gösterir." data-i18n-en="Each page has a clear next step.">Her sayfa bir sonraki adımı açıkça gösterir.</p>
-                                    </div>
-                                    <div class="col-sm-4">
-                                        <strong data-i18n-tr="Uygunluk" data-i18n-en="Fit">Uygunluk</strong>
-                                        <p style="margin:10px 0 0;" data-i18n-tr="Ürün anlatımı, alıcı aşamasına göre şekillenir." data-i18n-en="Product framing matches buyer stage.">Ürün anlatımı, alıcı aşamasına göre şekillenir.</p>
-                                    </div>
-                                    <div class="col-sm-4">
-                                        <strong data-i18n-tr="Yol haritası" data-i18n-en="Roadmap">Yol haritası</strong>
-                                        <p style="margin:10px 0 0;" data-i18n-tr="Gelecek görünür, ama abartı yok." data-i18n-en="The future is visible, without overpromising.">Gelecek görünür, ama abartı yok.</p>
-                                    </div>
-                                </div>
+                        <div class="manifesto-list">
+                            <div class="manifesto-item">
+                                <span class="manifesto-number">01</span>
+                                <strong data-i18n-tr="Katalog Odaklı" data-i18n-en="Catalog-first">Katalog Odaklı</strong>
+                                <p data-i18n-tr="Ölçeklenebilir mimari ve her kapasiteye uygun net makine seçenekleri." data-i18n-en="Scalable architecture and clear machine options for every capacity.">Ölçeklenebilir mimari ve her kapasiteye uygun net makine seçenekleri.</p>
+                            </div>
+                            <div class="manifesto-item">
+                                <span class="manifesto-number">02</span>
+                                <strong data-i18n-tr="Güven ve Performans" data-i18n-en="Trust and Performance">Güven ve Performans</strong>
+                                <p data-i18n-tr="Pazarlama sözleriyle değil, tekrarlanabilir endüstriyel çıktıyla konuşuyoruz." data-i18n-en="We speak with repeatable industrial output, not marketing promises.">Pazarlama sözleriyle değil, tekrarlanabilir endüstriyel çıktıyla konuşuyoruz.</p>
                             </div>
                         </div>
                     </div>
@@ -161,143 +118,70 @@
             </div>
         </section>
 
-        <section class="ducofex-section ducofex-machine-paths" style="padding-top:0;">
+        <section class="ducofex-section ducofex-machine-paths gs-reveal">
             <div class="container">
-                <div class="section-heading-1" style="margin-bottom:46px;">
-                    <h2 data-i18n-tr="Makine yolları" data-i18n-en="Machine paths">Makine yolları</h2>
-                    <p style="max-width:78ch;" data-i18n-tr="Alıcılar, atölyeler ve ölçek büyüten ekipler için iki net ürün girişi; iş ortakları için ayrı bir hat." data-i18n-en="Two clear product entries for buyers and scale-up teams, plus a dedicated lane for partners.">Alıcılar, atölyeler ve ölçek büyüten ekipler için iki net ürün girişi; iş ortakları için ayrı bir hat.</p>
+                <div class="section-heading-minimal">
+                    <h2 data-i18n-tr="Üretim Yolları" data-i18n-en="Production Paths">Üretim Yolları</h2>
                 </div>
 
-                <div class="row">
-                    <div class="col-md-7">
-                        <div class="ducofex-card" style="padding:46px; height:100%;">
-                            <div class="ducofex-pill" data-i18n-tr="Öne çıkan yön" data-i18n-en="Featured direction">Öne çıkan yön</div>
-                            <h3 data-i18n-tr="Gen-2: daha yüksek çıktılı üretim için." data-i18n-en="Gen-2: for higher-output production.">Gen-2: daha yüksek çıktılı üretim için.</h3>
-                            <p style="max-width:74ch;" data-i18n-tr="Daha net ölçek büyütme yolu, daha yüksek üretim güveni ve ticari kullanıma hazır bir makine hikâyesi arayan ekipler için." data-i18n-en="For teams that want a clearer scale-up path, stronger production confidence, and a machine story that feels ready for business use.">Daha net ölçek büyütme yolu, daha yüksek üretim güveni ve ticari kullanıma hazır bir makine hikâyesi arayan ekipler için.</p>
-                            <div class="row" style="margin-top:26px; row-gap:18px;">
-                                <div class="col-sm-6">
-                                    <strong data-i18n-tr="En uygun kullanım" data-i18n-en="Best for">En uygun kullanım</strong>
-                                    <p style="margin:10px 0 0;" data-i18n-tr="Güçlü, tekrarlanabilir üretim çıktısı hedefleyen atölyeler." data-i18n-en="Shops targeting strong, repeatable production output.">Güçlü, tekrarlanabilir üretim çıktısı hedefleyen atölyeler.</p>
-                                </div>
-                                <div class="col-sm-6">
-                                    <strong data-i18n-tr="Sonraki adım" data-i18n-en="Next step">Sonraki adım</strong>
-                                    <p style="margin:10px 0 0;" data-i18n-tr="Ürün sayfasını inceleyin ve teklif görüşmesini başlatın." data-i18n-en="Review the product page and open a quote conversation.">Ürün sayfasını inceleyin ve teklif görüşmesini başlatın.</p>
-                                </div>
-                            </div>
-                            <p style="margin:22px 0 0;">
-                                <a href="gen-2.html" style="color:var(--ducofex-primary-strong); text-decoration:none;" data-i18n-tr="Gen-2 ürün sayfasına git →" data-i18n-en="Go to Gen-2 →">Gen-2 ürün sayfasına git →</a>
-                            </p>
+                <div class="machine-path-grid">
+                    <div class="path-card gen-2-path">
+                        <div class="path-content">
+                            <div class="ducofex-pill" data-i18n-tr="Endüstriyel Üretim" data-i18n-en="Industrial Production">Endüstriyel Üretim</div>
+                            <h3 data-i18n-tr="Gen-2 Serisi" data-i18n-en="Gen-2 Series">Gen-2 Serisi</h3>
+                            <p data-i18n-tr="Yüksek hacimli üretim bantları ve tam zamanlı operasyonlar için tasarlandı." data-i18n-en="Designed for high-volume production lines and full-time operations.">Yüksek hacimli üretim bantları ve tam zamanlı operasyonlar için tasarlandı.</p>
+                            <a href="gen-2.html" class="path-link" data-i18n-tr="Gen-2'yi Keşfet" data-i18n-en="Discover Gen-2">Gen-2'yi Keşfet</a>
                         </div>
                     </div>
-                    <div class="col-md-5">
-                        <div class="ducofex-card" style="padding:46px; height:100%;">
-                            <div class="ducofex-pill" data-i18n-tr="Başlangıç yolu" data-i18n-en="Starting point">Başlangıç yolu</div>
-                            <h3 data-i18n-tr="Gen-1: güvenilir bir ilk CNC platformu." data-i18n-en="Gen-1: a credible first CNC platform.">Gen-1: güvenilir bir ilk CNC platformu.</h3>
-                            <p data-i18n-tr="İlk platformunu seçen üreticiler, küçük atölyeler ve erken aşama ekipler için." data-i18n-en="For makers, small shops, and early-stage teams choosing their first platform.">İlk platformunu seçen üreticiler, küçük atölyeler ve erken aşama ekipler için.</p>
-                            <div style="margin-top:22px; border-top:1px solid var(--ducofex-line); padding-top:18px;">
-                                <p style="margin:0;" data-i18n-tr="Gen-1, uygunluk ve yatırım ritmini netleştirmek için tasarlandı." data-i18n-en="Gen-1 is designed to clarify fit and investment rhythm.">Gen-1, uygunluk ve yatırım ritmini netleştirmek için tasarlandı.</p>
-                                <p style="margin:18px 0 0;">
-                                    <a href="gen-1.html" style="color:var(--ducofex-primary-strong); text-decoration:none;" data-i18n-tr="Gen-1 ürün sayfasına git →" data-i18n-en="Go to Gen-1 →">Gen-1 ürün sayfasına git →</a>
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="ducofex-card" style="padding:38px; margin-top:28px;">
-                    <div class="row" style="align-items:center;">
-                        <div class="col-md-8">
-                            <h3 style="margin-top:0;" data-i18n-tr="İş ortağı mısınız?" data-i18n-en="Are you a partner?">İş ortağı mısınız?</h3>
-                            <p style="margin:0;" data-i18n-tr="Dağıtım, marka iş birliği veya erken destek etrafında bir ilişki kurmak istiyorsanız iş ortaklıkları sayfasından başlayın." data-i18n-en="If you want to discuss distribution, brand collaboration, or early support, start on the partners page.">Dağıtım, marka iş birliği veya erken destek etrafında bir ilişki kurmak istiyorsanız iş ortaklıkları sayfasından başlayın.</p>
-                        </div>
-                        <div class="col-md-4" style="text-align:right;">
-                            <a href="partners.html" style="color:var(--ducofex-primary-strong); text-decoration:none;" data-i18n-tr="İş ortaklıklarını incele →" data-i18n-en="Explore partners →">İş ortaklıklarını incele →</a>
+                    <div class="path-card gen-1-path">
+                        <div class="path-content">
+                            <div class="ducofex-pill" data-i18n-tr="Başlangıç ve Atölye" data-i18n-en="Starter & Workshop">Başlangıç ve Atölye</div>
+                            <h3 data-i18n-tr="Gen-1 Serisi" data-i18n-en="Gen-1 Series">Gen-1 Serisi</h3>
+                            <p data-i18n-tr="Prototipleme ve ilk aşama üretimler için güvenilir, stabil bir başlangıç." data-i18n-en="A reliable, stable start for prototyping and early-stage production.">Prototipleme ve ilk aşama üretimler için güvenilir, stabil bir başlangıç.</p>
+                            <a href="gen-1.html" class="path-link" data-i18n-tr="Gen-1'i Keşfet" data-i18n-en="Discover Gen-1">Gen-1'i Keşfet</a>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section class="ducofex-section ducofex-future-direction" style="padding-top:0;">
+        <section class="ducofex-section gs-reveal">
             <div class="container">
-                <div class="row">
-                    <div class="col-md-7">
-                        <div class="ducofex-card" style="padding:46px; height:100%;">
-                            <div class="ducofex-pill" data-i18n-tr="Gelecek yönü" data-i18n-en="Future direction">Gelecek yönü</div>
-                            <h2 style="margin-top:14px;" data-i18n-tr="CNC’nin ötesinde, üretimi tamamlayan hizmetler." data-i18n-en="Beyond CNC: services that complete the workflow.">CNC’nin ötesinde, üretimi tamamlayan hizmetler.</h2>
-                            <p style="max-width:78ch;" data-i18n-tr="Ducofex, bugünkü makine değerini korurken pratik ek servisleri görünür kılar: 3D baskı, basılabilir modeller ve LokumAI gibi geleceğe dönük girişimler." data-i18n-en="Ducofex keeps today’s machine value grounded while making practical extensions visible: 3D printing, printable models, and future-facing initiatives like LokumAI.">Ducofex, bugünkü makine değerini korurken pratik ek servisleri görünür kılar: 3D baskı, basılabilir modeller ve LokumAI gibi geleceğe dönük girişimler.</p>
-                            <div style="margin-top:26px; border-top:1px solid var(--ducofex-line); padding-top:22px;">
-                                <div class="row" style="row-gap:18px;">
-                                    <div class="col-sm-4">
-                                        <strong data-i18n-tr="3D Baskı" data-i18n-en="3D Printing">3D Baskı</strong>
-                                        <p style="margin:10px 0 0;" data-i18n-tr="Makine akışını tamamlayan pratik üretim hizmetleri." data-i18n-en="Practical services that complement machine-led production.">Makine akışını tamamlayan pratik üretim hizmetleri.</p>
-                                    </div>
-                                    <div class="col-sm-4">
-                                        <strong data-i18n-tr="Basılabilir Modeller" data-i18n-en="Printable Models">Basılabilir Modeller</strong>
-                                        <p style="margin:10px 0 0;" data-i18n-tr="Stoklanabilir, tekrar üretilebilir model kitaplığı yaklaşımı." data-i18n-en="A library approach for repeatable, stockable models.">Stoklanabilir, tekrar üretilebilir model kitaplığı yaklaşımı.</p>
-                                    </div>
-                                    <div class="col-sm-4">
-                                        <strong data-i18n-tr="LokumAI" data-i18n-en="LokumAI">LokumAI</strong>
-                                        <p style="margin:10px 0 0;" data-i18n-tr="Kurgulanan, yakında açılacak üretim zekâsı hattı." data-i18n-en="A manufacturing intelligence lane under development.">Kurgulanan, yakında açılacak üretim zekâsı hattı.</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-md-5">
-                        <div class="ducofex-card" style="padding:46px; height:100%;">
-                            <h3 style="margin-top:0;" data-i18n-tr="Bu alanları keşfedin" data-i18n-en="Explore these areas">Bu alanları keşfedin</h3>
-                            <p data-i18n-tr="Gelecek yönünü inceleyebilir ya da bugün aktif olan üretim hizmetlerine göz atabilirsiniz." data-i18n-en="You can review the future direction, or explore services that are already active.">Gelecek yönünü inceleyebilir ya da bugün aktif olan üretim hizmetlerine göz atabilirsiniz.</p>
-                            <ul style="padding-left:20px; margin-bottom:0;">
-                                <li><a href="printing-3d.html" style="color:var(--ducofex-primary-strong); text-decoration:none;" data-i18n-tr="3D baskı sayfası" data-i18n-en="3D printing page">3D baskı sayfası</a></li>
-                                <li><a href="printable-models.html" style="color:var(--ducofex-primary-strong); text-decoration:none;" data-i18n-tr="Basılabilir modeller" data-i18n-en="Printable models">Basılabilir modeller</a></li>
-                                <li><a href="lokumai.html" style="color:var(--ducofex-primary-strong); text-decoration:none;" data-i18n-tr="LokumAI (yakında)" data-i18n-en="LokumAI (coming soon)">LokumAI (yakında)</a></li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="ducofex-section ducofex-final-cta" style="padding-top:0;">
-            <div class="container">
-                <div class="ducofex-card" style="padding:58px; text-align:center;">
-                    <div class="ducofex-pill" style="margin-bottom:18px;" data-i18n-tr="Doğru görüşmeyle başlayın" data-i18n-en="Start with the right conversation">Doğru görüşmeyle başlayın</div>
-                    <h2 style="max-width:26ch; margin-left:auto; margin-right:auto;" data-i18n-tr="Makine yolunu seçin ve Ducofex ile net bir sonraki adım belirleyin." data-i18n-en="Choose the machine path and set a clear next step with Ducofex.">Makine yolunu seçin ve Ducofex ile net bir sonraki adım belirleyin.</h2>
-                    <p style="max-width:70ch; margin:0 auto 30px;" data-i18n-tr="Kataloğu inceleyin, ürün sayfalarına inin ve satın alma veya iş birliği için doğrudan iletişime geçin." data-i18n-en="Review the catalog, go deeper on product pages, then contact Ducofex for purchase or collaboration.">Kataloğu inceleyin, ürün sayfalarına inin ve satın alma veya iş birliği için doğrudan iletişime geçin.</p>
-                    <div class="caption-btns">
-                        <a class="ducofex-btn" href="machines.html" data-i18n-tr="Makineleri İncele" data-i18n-en="Review machines">Makineleri İncele</a>
-                        <a class="ducofex-btn-secondary" href="contact-us.html" data-i18n-tr="Teklif İste" data-i18n-en="Request a quote">Teklif İste</a>
+                <div class="partner-cta-block">
+                    <h2 data-i18n-tr="Eko-sistemimizin bir parçası olun." data-i18n-en="Become part of our ecosystem.">Eko-sistemimizin bir parçası olun.</h2>
+                    <p data-i18n-tr="3D Baskı çözümleri, dağıtım ortaklıkları ve mühendislik hizmetleri." data-i18n-en="3D Printing solutions, distribution partnerships, and engineering services.">3D Baskı çözümleri, dağıtım ortaklıkları ve mühendislik hizmetleri.</p>
+                    <div class="caption-btns justify-center">
+                        <a class="ducofex-btn" href="partners.html" data-i18n-tr="İş Ortaklıkları" data-i18n-en="Partnerships">İş Ortaklıkları</a>
                     </div>
                 </div>
             </div>
         </section>
     </div>
 
-    <footer class="footer-2 ducofex-shell">
+    <footer class="footer-minimal ducofex-shell">
         <div class="container">
-            <div class="lib-copyrights">
-                <p data-i18n-tr="Ducofex Industries, CNC sistemleri ve yeni nesil üretim çözümleri geliştirir." data-i18n-en="Ducofex Industries builds CNC systems and next-generation fabrication solutions.">Ducofex Industries, CNC sistemleri ve yeni nesil üretim çözümleri geliştirir.</p>
-                <div class="social-icon">
-                    <ul>
-                        <li><a href="https://www.instagram.com/ducofex" title="Instagram"><i class="fa fa-instagram"></i></a></li>
-                        <li><a href="https://www.youtube.com/@Ducofex" title="YouTube" target="_blank" rel="noopener"><i class="fa fa-youtube-play"></i></a></li>
-                        <li><a href="mailto:info@ducofex.com" title="Email"><i class="fa fa-envelope"></i></a></li>
-                    </ul>
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="images/brand/ducofex-transparent.png" alt="Ducofex" class="footer-logo">
+                    <p data-i18n-tr="CNC sistemleri ve üretim çözümleri." data-i18n-en="CNC systems and fabrication solutions.">CNC sistemleri ve üretim çözümleri.</p>
                 </div>
-            </div>
-            <div class="back-to-top">
-                <a href="#top"><i class="fa fa-angle-up"></i></a>
+                <div class="footer-links">
+                    <a href="tos.html">Terms of Service</a>
+                    <a href="privacy.html">Privacy Policy</a>
+                </div>
+                <div class="footer-social">
+                    <a href="https://www.youtube.com/@Ducofex" target="_blank" rel="noopener">YouTube</a>
+                    <a href="mailto:info@ducofex.com">info@ducofex.com</a>
+                </div>
             </div>
         </div>
     </footer>
 </div>
+
 <script src="js/jquery.min.js"></script>
-<script src="js/modernizr.custom.js"></script>
-<script src="js/bootstrap.min.js"></script>
-<script src="js/dl-menu/jquery.dlmenu.js"></script>
 <script src="js/ducofex-i18n.js"></script>
-<script src="js/functions.js"></script>
+<!-- New 3D and Animation Scripts -->
+<script src="js/main-3d.js"></script>
+
 </body>
 </html>
