@@ -2,262 +2,383 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title data-i18n-tr="Makineler | Ducofex Industries" data-i18n-en="Machines | Ducofex Industries">Makineler | Ducofex Industries</title>
-<link rel="icon" type="image/png" href="images/brand/akrep.png">
-<link rel="apple-touch-icon" href="images/brand/akrep.png">
-<link href="style.css" rel="stylesheet">
-<link href="css/themetypo.css" rel="stylesheet">
-<link href="css/bootstrap.css" rel="stylesheet">
-<link href="css/color.css" rel="stylesheet">
-<link href="css/font-awesome.min.css" rel="stylesheet">
-<link href="css/jquery.bxslider.css" rel="stylesheet">
-<link href="css/bootstrap-slider.css" rel="stylesheet">
-<link href="css/widget.css" rel="stylesheet">
-<link href="css/owl.carousel.css" rel="stylesheet">
-<link href="css/responsive.css" rel="stylesheet">
-<link href="css/ducofex-theme.css" rel="stylesheet">
-<link href="js/dl-menu/component.css" rel="stylesheet">
+<meta name="color-scheme" content="dark light">
+<script>
+(function(){try{var t=localStorage.getItem("ducofex-theme");if(t==="light"){document.documentElement.classList.add("light-theme");document.documentElement.setAttribute("data-theme","light");document.querySelector('meta[name="color-scheme"]').setAttribute("content","light");}else{document.documentElement.classList.add("dark-theme");document.documentElement.setAttribute("data-theme","dark");}}catch(e){}})();
+</script>
+<title data-edit-id="seo.title" data-i18n-en="CNC Machine Catalog: Gen-1 &amp; Gen-2 | Ducofex Industries" data-i18n-tr="CNC Makine Kataloğu: Gen-1 ve Gen-2 | Ducofex Industries">CNC Machine Catalog: Gen-1 &amp; Gen-2 | Ducofex Industries</title>
+<meta name="description" data-edit-id="seo.description" data-i18n-en="Compare Ducofex Gen-1 workshop and Gen-2 production CNC systems. Review ball-screw mechanics, containment architecture, workloads, and consultation paths." data-i18n-tr="Ducofex Gen-1 atölye ve Gen-2 üretim CNC sistemlerini karşılaştırın. Vidalı mil mekaniğini, kapalı kabin yapısını ve teklif sürecini hemen inceleyin." content="Compare Ducofex Gen-1 workshop and Gen-2 production CNC systems. Review ball-screw mechanics, containment architecture, workloads, and consultation paths.">
+<link rel="canonical" href="https://ducofex.com/machines.html">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ducofex Industries">
+<meta property="og:title" content="CNC Machine Catalog: Gen-1 &amp; Gen-2 | Ducofex Industries">
+<meta property="og:description" content="Compare Ducofex Gen-1 workshop and Gen-2 production CNC systems. Review ball-screw mechanics, containment architecture, workloads, and consultation paths.">
+<meta property="og:url" content="https://ducofex.com/machines.html">
+<meta property="og:image" content="https://ducofex.com/images/brand/og-share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ducofex Industries — CNC Systems and Polymathic Engineering">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CNC Machine Catalog: Gen-1 &amp; Gen-2 | Ducofex Industries">
+<meta name="twitter:description" content="Compare Ducofex Gen-1 workshop and Gen-2 production CNC systems. Review ball-screw mechanics, containment architecture, workloads, and consultation paths.">
+<meta name="twitter:image" content="https://ducofex.com/images/brand/og-share.png">
+<meta name="twitter:image:alt" content="Ducofex Industries — CNC Systems and Polymathic Engineering">
+
+<!-- Icons & Styles -->
+<link rel="icon" type="image/png" sizes="32x32" href="images/brand/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="images/brand/apple-touch-icon.png">
+<link rel="stylesheet" href="css/ducofex-theme.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://ducofex.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Machines",
+      "item": "https://ducofex.com/machines.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I decide between the Ducofex Gen-1 and Gen-2 CNC platforms?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Choose Gen-1 if you need a compact, enclosed first CNC system for prototyping, R&D fixtures, education, or short-run custom parts. Choose Gen-2 if your team runs repeatable batch production, heavier cutting schedules, or delivery-bound client manufacturing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does the quoting and consultation process work at Ducofex Industries?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Every machine inquiry starts with a technical workload review rather than an automated cart. Send your target materials, typical part dimensions, tolerances, and facility constraints via our contact page, and our engineering team recommends the exact Gen-1 or Gen-2 configuration and lead-time proposal."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there a structured upgrade path if we start on Gen-1 and scale to Gen-2 later?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Both platforms share Ducofex’s GRBL-compatible motion control philosophy, dual-layer containment approach, and CAM workflow conventions—allowing operators trained on Gen-1 to transition into Gen-2 batch production while retaining Gen-1 as a dedicated prototyping cell."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can Ducofex accommodate custom workholding, enclosure sensors, or partner integrations?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Because we design our mechanical enclosures, ball-screw stages, and local-network sensor modules in-house in Istanbul, we evaluate custom workholding, specialized filtration, and distributor or OEM partnership requests directly during consultation."
+      }
+    }
+  ]
+}
+</script>
 </head>
-<body id="top">
-<div class="wrapper kode-header-class-3">
-  <header class="header-3 ducofex-shell">
-    <div class="container">
-      <div class="logo-container">
-        <div class="row">
-          <div class="col-md-3">
-            <div class="logo">
-              <a href="index.html"><img src="images/brand/ducofex-transparent.png" alt="Ducofex Industries"></a>
-            </div>
-          </div>
-          <div class="col-md-9">
-            <div class="top-strip">
-              <div class="pull-left">
-                <p data-i18n-tr="Gelişmiş CNC sistemleri, üretim çözümleri ve geleceğe hazır üretim araçları." data-i18n-en="Advanced CNC systems, fabrication solutions, and future-ready manufacturing tools.">Gelişmiş CNC sistemleri, üretim çözümleri ve geleceğe hazır üretim araçları.</p>
-              </div>
-              <div class="top-strip-actions">
-                <a href="mailto:info@ducofex.com" class="pull-left">info@ducofex.com</a>
-                <a href="https://www.youtube.com/@Ducofex" target="_blank" rel="noopener" class="ducofex-social-link">YouTube</a>
-                <div class="ducofex-lang-switch" aria-label="Language switcher">
-                  <button type="button" data-lang-toggle="tr" class="is-active">TR</button>
-                  <span>/</span>
-                  <button type="button" data-lang-toggle="en">EN</button>
-                </div>
-              </div>
-            </div>
-            <div class="kode-navigation">
-              <ul>
-                <li><a href="index.html" data-i18n-tr="Ana Sayfa" data-i18n-en="Home">Ana Sayfa</a></li>
-                <li class="active"><a href="machines.html" data-i18n-tr="Makineler" data-i18n-en="Machines">Makineler</a></li>
-                <li><a href="printing-3d.html" data-i18n-tr="3D Baskı" data-i18n-en="3D Printing">3D Baskı</a></li>
-                <li><a href="printable-models.html" data-i18n-tr="Basılabilir Modeller" data-i18n-en="Printable Models">Basılabilir Modeller</a></li>
-                <li><a href="partners.html" data-i18n-tr="İş Ortaklıkları" data-i18n-en="Partners">İş Ortaklıkları</a></li>
-                <li><a href="about-us.html" data-i18n-tr="Hakkımızda" data-i18n-en="About">Hakkımızda</a></li>
-                <li><a href="contact-us.html" data-i18n-tr="İletişim" data-i18n-en="Contact">İletişim</a></li>
-                <li><a href="lokumai.html">LokumAI <span class="ducofex-nav-badge" data-i18n-tr="Yakında" data-i18n-en="Coming Soon">Yakında</span></a></li>
-              </ul>
-            </div>
-            <div id="kode-responsive-navigation" class="dl-menuwrapper">
-              <button class="dl-trigger" data-i18n-tr="Menüyü Aç" data-i18n-en="Open Menu">Menüyü Aç</button>
-              <ul class="dl-menu">
-                <li><a href="index.html" data-i18n-tr="Ana Sayfa" data-i18n-en="Home">Ana Sayfa</a></li>
-                <li class="active"><a href="machines.html" data-i18n-tr="Makineler" data-i18n-en="Machines">Makineler</a></li>
-                <li><a href="printing-3d.html" data-i18n-tr="3D Baskı" data-i18n-en="3D Printing">3D Baskı</a></li>
-                <li><a href="printable-models.html" data-i18n-tr="Basılabilir Modeller" data-i18n-en="Printable Models">Basılabilir Modeller</a></li>
-                <li><a href="partners.html" data-i18n-tr="İş Ortaklıkları" data-i18n-en="Partners">İş Ortaklıkları</a></li>
-                <li><a href="about-us.html" data-i18n-tr="Hakkımızda" data-i18n-en="About">Hakkımızda</a></li>
-                <li><a href="contact-us.html" data-i18n-tr="İletişim" data-i18n-en="Contact">İletişim</a></li>
-                <li><a href="lokumai.html">LokumAI</a></li>
-              </ul>
-            </div>
-          </div>
+<body>
+<a href="#main-content" class="skip-link visually-hidden" data-i18n-en="Skip to main content" data-i18n-tr="Ana içeriğe geç">Skip to main content</a>
+
+<header class="dfx-header">
+  <div class="dfx-container dfx-header-bar">
+    <a class="dfx-brand" href="/" aria-label="Ducofex Industries Home">
+      <img src="images/brand/ducofex-transparent.png" alt="Ducofex Industries" width="136" height="51">
+    </a>
+
+    <nav id="primary-nav" class="dfx-nav" aria-label="Primary">
+      <ul class="dfx-nav-list">
+          <li><a href="/" data-i18n-en="Home" data-i18n-tr="Ana Sayfa">Home</a></li>
+          <li><a href="machines.html" aria-current="page" data-i18n-en="Machines" data-i18n-tr="Makineler">Machines</a></li>
+          <li><a href="printing-3d.html" data-i18n-en="3D Printing" data-i18n-tr="3D Baskı">3D Printing</a></li>
+          <li><a href="printable-models.html" data-i18n-en="Printable Models" data-i18n-tr="Basılabilir Modeller">Printable Models</a></li>
+          <li><a href="partners.html" data-i18n-en="Partners" data-i18n-tr="İş Ortaklıkları">Partners</a></li>
+          <li><a href="about-us.html" data-i18n-en="About" data-i18n-tr="Hakkımızda">About</a></li>
+          <li><a href="contact-us.html" data-i18n-en="Contact" data-i18n-tr="İletişim">Contact</a></li>
+          <li><a href="lokumai.html"><span data-i18n-en="LokumAI" data-i18n-tr="LokumAI">LokumAI</span> <span class="dfx-nav-badge" data-i18n-en="Soon" data-i18n-tr="Yakında">Soon</span></a></li>
+      </ul>
+    </nav>
+
+    <div class="dfx-utilities">
+      <div class="dfx-lang-switch" role="group" aria-label="Language selection">
+        <button type="button" data-lang-toggle="en" class="is-active" aria-pressed="true">EN</button>
+        <button type="button" data-lang-toggle="tr" aria-pressed="false">TR</button>
+      </div>
+
+      <button type="button" id="theme-toggle" class="dfx-icon-btn" aria-label="Toggle light or dark theme" data-i18n-aria-en="Toggle light or dark theme" data-i18n-aria-tr="Açık veya koyu temayı değiştir" aria-pressed="false">
+        <svg class="dfx-icon-sun" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <circle cx="12" cy="12" r="4.5"></circle>
+          <path d="M12 2v2.5M12 19.5V22M4.93 4.93l1.77 1.77M17.3 17.3l1.77 1.77M2 12h2.5M19.5 12H22M4.93 19.07l1.77-1.77M17.3 6.7l1.77-1.77"></path>
+        </svg>
+        <svg class="dfx-icon-moon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"></path>
+        </svg>
+      </button>
+
+      <button type="button" id="mobile-menu-toggle" class="dfx-menu-toggle" aria-expanded="false" aria-controls="primary-nav" data-i18n-en="Menu" data-i18n-tr="Menü">Menu</button>
+    </div>
+  </div>
+</header>
+<main id="main-content">
+  <nav class="dfx-breadcrumb" aria-label="Breadcrumb">
+  <div class="dfx-container">
+    <ol>
+      <li><a href="/" data-i18n-en="Home" data-i18n-tr="Ana Sayfa">Home</a></li><li><span aria-current="page" data-i18n-en="Machines" data-i18n-tr="Makineler">Machines</span></li>
+    </ol>
+  </div>
+</nav>
+  <section class="dfx-hero">
+    <div class="dfx-container dfx-hero-grid">
+      <div>
+        <span class="dfx-eyebrow" data-anime-hero data-edit-id="machines.eyebrow" data-i18n-en="CNC Machine Catalog" data-i18n-tr="CNC Makine Kataloğu">CNC Machine Catalog</span>
+        <h1 id="page-title" tabindex="-1" data-anime-hero data-edit-id="machines.h1" data-i18n-en="Workshop and production CNC systems built on rigid mechanics." data-i18n-tr="Rijit mekanik üzerine kurulu atölye ve üretim CNC sistemleri.">Workshop and production CNC systems built on rigid mechanics.</h1>
+        <p class="dfx-hero-lead" data-anime-hero data-edit-id="machines.lead" data-i18n-en="Our CNC catalog is intentionally distilled to two platforms: Gen-1 for compact prototyping and custom fabrication shops, and Gen-2 for sustained, repeatable production throughput." data-i18n-tr="CNC kataloğumuz bilinçli olarak iki net platforma odaklanır: kompakt prototipleme ve özel imalat atölyeleri için Gen-1; kesintisiz ve tekrarlanabilir seri üretim çıktısı için Gen-2.">Our CNC catalog is intentionally distilled to two platforms: Gen-1 for compact prototyping and custom fabrication shops, and Gen-2 for sustained, repeatable production throughput.</p>
+        <div class="dfx-actions" data-anime-hero>
+          <a class="dfx-btn" href="#machine-comparison" data-i18n-en="Compare Gen-1 vs. Gen-2" data-i18n-tr="Gen-1 ve Gen-2 Karşılaştır">Compare Gen-1 vs. Gen-2</a>
+          <a class="dfx-btn-secondary" href="contact-us.html" data-i18n-en="Request Workload Fit Review" data-i18n-tr="İş Yükü Uygunluk Analizi İste">Request Workload Fit Review</a>
         </div>
       </div>
-    </div>
-  </header>
 
-  <section class="ducofex-hero">
-    <div class="container">
-      <div class="row">
-        <div class="col-md-7">
-          <div class="ducofex-pill">
-            <img src="images/brand/akrep.png" alt="" width="28" height="28">
-            Machine Catalog
-          </div>
-          <h1 data-i18n-tr="Üretim ölçeğinize uyan Ducofex platformunu seçin." data-i18n-en="Choose the Ducofex platform that fits your build scale.">Üretim ölçeğinize uyan Ducofex platformunu seçin.</h1>
-          <p data-i18n-tr="Mevcut ürün grubumuz bilinçli olarak odaklı tutuldu: hızlı hareket eden atölyeler için pratik bir giriş platformu ve daha yüksek çıktı, daha sıkı süreç kontrolü ve gelecekteki büyümeyi planlayan ekipler için daha güçlü bir sistem." data-i18n-en="Our current lineup is intentionally focused: one practical entry platform for fast-moving workshops and one stronger system for teams planning higher throughput, tighter process control, and future expansion.">Mevcut ürün grubumuz bilinçli olarak odaklı tutuldu: hızlı hareket eden atölyeler için pratik bir giriş platformu ve daha yüksek çıktı, daha sıkı süreç kontrolü ve gelecekteki büyümeyi planlayan ekipler için daha güçlü bir sistem.</p>
-          <div class="ducofex-cta-group" style="margin-top:30px;">
-            <a class="ducofex-btn" href="#machine-comparison" data-i18n-tr="Platformları Karşılaştır" data-i18n-en="Compare Platforms">Platformları Karşılaştır</a>
-            <a class="ducofex-btn-secondary" href="contact-us.html" data-i18n-tr="Satış danışmanlığı iste" data-i18n-en="Request Sales Guidance">Satış danışmanlığı iste</a>
-          </div>
-        </div>
-        <div class="col-md-5">
-          <div class="ducofex-card" style="padding:32px;">
-            <h3 data-i18n-tr="Bu sayfa nasıl kullanılmalı" data-i18n-en="How to use this overview">Bu sayfa nasıl kullanılmalı</h3>
-            <ul style="margin:0; padding-left:18px;">
-              <li data-i18n-tr="Ekibinizin desteklemesi gereken iş yüküyle başlayın." data-i18n-en="Start with the workload your team needs to support.">Ekibinizin desteklemesi gereken iş yüküyle başlayın.</li>
-              <li data-i18n-tr="Her platform için güven göstergelerini ve yükseltme yolunu inceleyin." data-i18n-en="Check the trust signals and upgrade path for each platform.">Her platform için güven göstergelerini ve yükseltme yolunu inceleyin.</li>
-              <li data-i18n-tr="Teklif ve planlama görüşmelerine geçmek için ürün sayfalarını kullanın." data-i18n-en="Use the product pages to move into quote and planning conversations.">Teklif ve planlama görüşmelerine geçmek için ürün sayfalarını kullanın.</li>
-            </ul>
-          </div>
+      <div class="dfx-media-frame" data-anime-hero>
+        <svg class="dfx-schematic-svg" viewBox="0 0 560 340" role="img" aria-label="Architectural schematic GEN-1 / GEN-2 SHARED KINEMATICS">
+  <title>Ducofex CNC Architectural Cross-Section (GEN-1 / GEN-2 SHARED KINEMATICS)</title>
+  <rect class="dfx-draw-path" x="24" y="20" width="512" height="300" fill="none" stroke="currentColor" stroke-opacity="0.24" stroke-width="1"/>
+  <rect class="dfx-draw-path" x="44" y="38" width="472" height="252" fill="none" stroke="currentColor" stroke-opacity="0.45" stroke-width="1.2"/>
+  <!-- Linear Guideways & Ball Screw -->
+  <line class="dfx-draw-path" x1="76" y1="112" x2="484" y2="112" stroke="currentColor" stroke-width="1.6"/>
+  <line class="dfx-draw-path" x1="76" y1="136" x2="484" y2="136" stroke="#5E83FF" stroke-width="1.5" stroke-dasharray="6 3"/>
+  <line class="dfx-draw-path" x1="76" y1="160" x2="484" y2="160" stroke="currentColor" stroke-width="1.6"/>
+  <!-- Gantry Pillars -->
+  <rect class="dfx-draw-path" x="72" y="64" width="20" height="196" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <rect class="dfx-draw-path" x="468" y="64" width="20" height="196" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <!-- Spindle Carriage -->
+  <rect class="dfx-draw-path" x="236" y="78" width="88" height="106" fill="none" stroke="#5E83FF" stroke-width="1.8"/>
+  <line class="dfx-draw-path" x1="280" y1="184" x2="280" y2="232" stroke="#5E83FF" stroke-width="2"/>
+  <!-- Sloped Chip & Coolant Filtration Tray -->
+  <polyline class="dfx-draw-path" points="72,260 468,274 468,286 72,286 72,260" fill="none" stroke="currentColor" stroke-opacity="0.55" stroke-width="1.2"/>
+  <!-- Telemetry Sensor Nodes -->
+  <circle class="dfx-pulse-node" cx="280" cy="232" r="4.5" fill="#5E83FF"/>
+  <circle class="dfx-pulse-node" cx="96" cy="54" r="3.5" fill="#5E83FF"/>
+  <circle class="dfx-pulse-node" cx="464" cy="274" r="3.5" fill="#5E83FF"/>
+</svg>
+        <div class="dfx-schematic-caption">
+          <span data-i18n-en="DUAL-LAYER CONTAINMENT · BALL-SCREW AXES" data-i18n-tr="ÇİFT KATMANLI KABİN · VİDALI MİL EKSENLER">DUAL-LAYER CONTAINMENT · BALL-SCREW AXES</span>
+          <span class="dfx-owner-input" data-edit-id="machines.photo_placeholder" data-i18n-en="[OWNER INPUT: Lineup Photo Pending]" data-i18n-tr="[SAHİP GİRİŞİ: Katalog Fotoğrafı Bekleniyor]">[OWNER INPUT: Lineup Photo Pending]</span>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="ducofex-section ducofex-product-rationale">
-    <div class="container">
-      <div class="section-heading-1" style="margin-bottom:44px;">
-        <h2 data-i18n-tr="Platforma göre karar verin" data-i18n-en="Decide by platform">Platforma göre karar verin</h2>
-        <p data-i18n-tr="Ducofex kataloğu iki net yola indirgenir. Aşağıdan iş yükünüze uyan yolu seçin, ardından ürün sayfasına geçin." data-i18n-en="The Ducofex catalog is reduced to two clear paths. Pick the route that matches your workload, then move into the product page.">Ducofex kataloğu iki net yola indirgenir. Aşağıdan iş yükünüze uyan yolu seçin, ardından ürün sayfasına geçin.</p>
-      </div>
-      <div class="ducofex-card" style="padding:46px;">
-        <div class="row" style="row-gap:38px;">
-          <div class="col-md-6" id="gen-1-card" style="padding-right:34px; border-right:1px solid rgba(141,164,204,.12);">
-            <div class="ducofex-pill">Gen-1</div>
-            <h3 style="margin-top:18px;" data-i18n-tr="Ciddi atölyeler için pratik bir ilk CNC platformu." data-i18n-en="A practical first CNC platform for serious workshops.">Ciddi atölyeler için pratik bir ilk CNC platformu.</h3>
-            <p data-i18n-tr="Gen-1; hızlı adapte olmak isteyen atölyeler için güvenilir bir giriş yoludur: operasyonel karmaşıklığı artırmadan üretime başlayın ve ihtiyaç büyürse Gen-2’ye geçin." data-i18n-en="Gen-1 is the reliable entry route for workshops that need fast adoption: start producing without adding operational complexity, then move up to Gen-2 when the need grows.">Gen-1; hızlı adapte olmak isteyen atölyeler için güvenilir bir giriş yoludur: operasyonel karmaşıklığı artırmadan üretime başlayın ve ihtiyaç büyürse Gen-2’ye geçin.</p>
-            <ul class="ducofex-spec-list" style="margin-top:24px;">
-              <li>
-                <span class="ducofex-spec-label" data-i18n-tr="En uygun" data-i18n-en="Best for">En uygun</span>
-                <span class="ducofex-spec-value" data-i18n-tr="Özel işler, prototip, erken seri üretim" data-i18n-en="Custom work, prototyping, early production">Özel işler, prototip, erken seri üretim</span>
-              </li>
-              <li>
-                <span class="ducofex-spec-label" data-i18n-tr="Karar avantajı" data-i18n-en="Decision strength">Karar avantajı</span>
-                <span class="ducofex-spec-value" data-i18n-tr="Daha düşük bariyer, daha hızlı başlangıç" data-i18n-en="Lower barrier, faster start">Daha düşük bariyer, daha hızlı başlangıç</span>
-              </li>
-            </ul>
-            <div style="margin-top:26px; display:flex; gap:14px; flex-wrap:wrap;">
-              <a class="ducofex-btn" href="gen-1.html" data-i18n-tr="Gen-1’i İncele" data-i18n-en="Review Gen-1">Gen-1’i İncele</a>
-              <a class="ducofex-btn-secondary" href="contact-us.html" data-i18n-tr="Uygunluk değerlendirmesi iste" data-i18n-en="Request Fit Assessment">Uygunluk değerlendirmesi iste</a>
-            </div>
+  <section class="dfx-section">
+    <div class="dfx-container">
+      <span class="dfx-eyebrow" data-i18n-en="01 · Platform Selection" data-i18n-tr="01 · Platform Seçimi">01 · Platform Selection</span>
+      <h2 style="margin-block-end: 48px;" data-edit-id="machines.platforms_h2" data-i18n-en="Select the CNC architecture matched to your operating stage." data-i18n-tr="Operasyon aşamanıza uyan CNC mimarisini seçin.">Select the CNC architecture matched to your operating stage.</h2>
+
+      <div class="dfx-hairline-grid" data-anime-group>
+        <article class="dfx-cell dfx-cell--surface" data-anime-item>
+          <div>
+            <span class="dfx-index" data-i18n-en="GEN-1 · COMPACT WORKSHOP CNC" data-i18n-tr="GEN-1 · KOMPAKT ATÖLYE CNC">GEN-1 · COMPACT WORKSHOP CNC</span>
+            <h3 data-i18n-en="Ducofex Gen-1 Compact Workshop System" data-i18n-tr="Ducofex Gen-1 Kompakt Atölye Sistemi">Ducofex Gen-1 Compact Workshop System</h3>
+            <p data-i18n-en="Engineered for R&amp;D labs, hardware startups, architectural modelmakers, and custom shops bringing precision milling in-house without dedicating industrial floor space." data-i18n-tr="Endüstriyel fabrika alanı ayırmadan hassas talaşlı imalatı kendi bünyesine taşımak isteyen Ar-Ge laboratuvarları, donanım girişimleri ve özel atölyeler için geliştirildi.">Engineered for R&amp;D labs, hardware startups, architectural modelmakers, and custom shops bringing precision milling in-house without dedicating industrial floor space.</p>
+            <p data-i18n-en="Features enclosed dual-acrylic chip and mist containment, ball-screw motion architecture, and clean operator onboarding." data-i18n-tr="Çift katmanlı akrilik talaş ve sıvı yalıtımı, vidalı mil hareket mimarisi ve hızlı operatör adaptasyonu sunar.">Features enclosed dual-acrylic chip and mist containment, ball-screw motion architecture, and clean operator onboarding.</p>
           </div>
-          <div class="col-md-6" id="gen-2-card" style="padding-left:34px;">
-            <div class="ducofex-pill">Gen-2</div>
-            <h3 style="margin-top:18px;" data-i18n-tr="Ölçek büyütmeyi planlayan ekipler için daha yüksek güven sunan bir platform." data-i18n-en="A higher-confidence platform for teams planning to scale.">Ölçek büyütmeyi planlayan ekipler için daha yüksek güven sunan bir platform.</h3>
-            <p data-i18n-tr="Gen-2; daha talepkâr iş akışları için konumlandırılır. Çıktı hedefleri, teslim taahhütleri ve büyüme planları netleştiğinde daha doğru yol olur." data-i18n-en="Gen-2 is positioned for more demanding workflows. It becomes the right path once throughput targets, delivery commitments, and growth plans are clear.">Gen-2; daha talepkâr iş akışları için konumlandırılır. Çıktı hedefleri, teslim taahhütleri ve büyüme planları netleştiğinde daha doğru yol olur.</p>
-            <ul class="ducofex-spec-list" style="margin-top:24px;">
-              <li>
-                <span class="ducofex-spec-label" data-i18n-tr="En uygun" data-i18n-en="Best for">En uygun</span>
-                <span class="ducofex-spec-value" data-i18n-tr="Tekrarlanabilir üretim, büyüyen operasyonlar" data-i18n-en="Repeatable production, scaling operations">Tekrarlanabilir üretim, büyüyen operasyonlar</span>
-              </li>
-              <li>
-                <span class="ducofex-spec-label" data-i18n-tr="Karar avantajı" data-i18n-en="Decision strength">Karar avantajı</span>
-                <span class="ducofex-spec-value" data-i18n-tr="Daha yüksek güven, daha olgun üretim yolu" data-i18n-en="Higher confidence, more mature production path">Daha yüksek güven, daha olgun üretim yolu</span>
-              </li>
-            </ul>
-            <div style="margin-top:26px; display:flex; gap:14px; flex-wrap:wrap;">
-              <a class="ducofex-btn" href="gen-2.html" data-i18n-tr="Gen-2’yi İncele" data-i18n-en="Review Gen-2">Gen-2’yi İncele</a>
-              <a class="ducofex-btn-secondary" href="contact-us.html" data-i18n-tr="Ürün danışmanlığı iste" data-i18n-en="Request Product Guidance">Ürün danışmanlığı iste</a>
-            </div>
+          <div class="dfx-actions" style="margin-block-start: 16px;">
+            <a class="dfx-btn" href="gen-1.html" data-i18n-en="Inspect Gen-1 Specifications" data-i18n-tr="Gen-1 Özelliklerini İncele">Inspect Gen-1 Specifications</a>
+            <a class="dfx-btn-secondary" href="contact-us.html" data-i18n-en="Quote Gen-1" data-i18n-tr="Gen-1 Teklifi Al">Quote Gen-1</a>
           </div>
-        </div>
+        </article>
+
+        <article class="dfx-cell dfx-cell--surface" data-anime-item>
+          <div>
+            <span class="dfx-index" data-i18n-en="GEN-2 · INDUSTRIAL PRODUCTION CNC" data-i18n-tr="GEN-2 · ENDÜSTRİYEL ÜRETİM CNC">GEN-2 · INDUSTRIAL PRODUCTION CNC</span>
+            <h3 data-i18n-en="Ducofex Gen-2 Production Machining System" data-i18n-tr="Ducofex Gen-2 Üretim İşleme Sistemi">Ducofex Gen-2 Production Machining System</h3>
+            <p data-i18n-en="Built for growing fabrication businesses and production engineering teams executing repeatable part runs, longer duty cycles, and strict customer delivery schedules." data-i18n-tr="Tekrarlanabilir parça serileri, uzun çalışma vardiyaları ve sıkı müşteri teslim takvimleri yürüten büyüyen imalat işletmeleri ile üretim ekipleri için tasarlandı.">Built for growing fabrication businesses and production engineering teams executing repeatable part runs, longer duty cycles, and strict customer delivery schedules.</p>
+            <p data-i18n-en="Reinforces structural rigidity, high-torque axis drive authority, coolant recirculation filtration, and continuous local-network monitoring." data-i18n-tr="Yapısal rijitliği, yüksek torklu eksen tahrik gücünü, soğutma sıvısı devirdaim filtrasyonunu ve kesintisiz yerel ağ izlemesini üst seviyeye taşır.">Reinforces structural rigidity, high-torque axis drive authority, coolant recirculation filtration, and continuous local-network monitoring.</p>
+          </div>
+          <div class="dfx-actions" style="margin-block-start: 16px;">
+            <a class="dfx-btn" href="gen-2.html" data-i18n-en="Inspect Gen-2 Specifications" data-i18n-tr="Gen-2 Özelliklerini İncele">Inspect Gen-2 Specifications</a>
+            <a class="dfx-btn-secondary" href="contact-us.html" data-i18n-en="Quote Gen-2" data-i18n-tr="Gen-2 Teklifi Al">Quote Gen-2</a>
+          </div>
+        </article>
       </div>
     </div>
   </section>
 
-  <section class="ducofex-section" style="padding-top:0;" id="machine-comparison">
-    <div class="container">
-      <div class="section-heading-1">
-        <h2 data-i18n-tr="İki Ducofex yolunu karşılaştırın" data-i18n-en="Compare the two Ducofex paths">İki Ducofex yolunu karşılaştırın</h2>
-        <p data-i18n-tr="Karşılaştırma eylemi artık bu sayfada gerçekten işe yarıyor: farklarla başlayın, sonra iş yükünüze uyan modele geçin." data-i18n-en="The compare action now stays useful on this page: start with the differences, then jump into the model that fits your workload.">Karşılaştırma eylemi artık bu sayfada gerçekten işe yarıyor: farklarla başlayın, sonra iş yükünüze uyan modele geçin.</p>
-      </div>
-      <div class="ducofex-card" style="padding:46px;">
-        <div class="row" style="row-gap:38px;">
-          <div class="col-md-6" style="padding-right:34px; border-right:1px solid rgba(141,164,204,.12);">
-            <div class="ducofex-pill">Gen-1</div>
-            <h3 style="margin-top:18px;" data-i18n-tr="İlk makinesini alacaklar için en uygun" data-i18n-en="Best for first-machine buyers">İlk makinesini alacaklar için en uygun</h3>
-            <ul class="ducofex-spec-list" style="margin-top:20px;">
-              <li>
-                <span class="ducofex-spec-label" data-i18n-tr="Alıcı profili" data-i18n-en="Buyer profile">Alıcı profili</span>
-                <span class="ducofex-spec-value" data-i18n-tr="Atölyeler, üreticiler, erken aşama üretim ekipleri" data-i18n-en="Workshops, makers, early production teams">Atölyeler, üreticiler, erken aşama üretim ekipleri</span>
-              </li>
-              <li>
-                <span class="ducofex-spec-label" data-i18n-tr="Neden tercih edilmeli" data-i18n-en="Why choose it">Neden tercih edilmeli</span>
-                <span class="ducofex-spec-value" data-i18n-tr="Çok erken fazla yük almadan güvenilir bir CNC platformuna sahip olun" data-i18n-en="Get a credible CNC platform without overcommitting too early">Çok erken fazla yük almadan güvenilir bir CNC platformuna sahip olun</span>
-              </li>
-            </ul>
-          </div>
-          <div class="col-md-6" style="padding-left:34px;">
-            <div class="ducofex-pill">Gen-2</div>
-            <h3 style="margin-top:18px;" data-i18n-tr="Ölçek büyütme ve daha güçlü çıktı için en uygun" data-i18n-en="Best for scaling and stronger throughput">Ölçek büyütme ve daha güçlü çıktı için en uygun</h3>
-            <ul class="ducofex-spec-list" style="margin-top:20px;">
-              <li>
-                <span class="ducofex-spec-label" data-i18n-tr="Alıcı profili" data-i18n-en="Buyer profile">Alıcı profili</span>
-                <span class="ducofex-spec-value" data-i18n-tr="Büyüyen atölyeler, üretim odaklı ekipler" data-i18n-en="Scaling workshops, production-minded teams">Büyüyen atölyeler, üretim odaklı ekipler</span>
-              </li>
-              <li>
-                <span class="ducofex-spec-label" data-i18n-tr="Neden tercih edilmeli" data-i18n-en="Why choose it">Neden tercih edilmeli</span>
-                <span class="ducofex-spec-value" data-i18n-tr="Daha talepkâr bir iş akışını ve daha ciddi bir çıktı hedefini destekler" data-i18n-en="Support a more demanding workflow and a more serious output target">Daha talepkâr bir iş akışını ve daha ciddi bir çıktı hedefini destekler</span>
-              </li>
-            </ul>
-          </div>
-        </div>
+  <section class="dfx-section" id="machine-comparison">
+    <div class="dfx-container">
+      <span class="dfx-eyebrow" data-i18n-en="02 · Technical &amp; Commercial Comparison" data-i18n-tr="02 · Teknik ve Ticari Karşılaştırma">02 · Technical &amp; Commercial Comparison</span>
+      <h2 style="margin-block-end: 18px;" data-edit-id="machines.comp_h2" data-i18n-en="Gen-1 vs. Gen-2 platform comparison." data-i18n-tr="Gen-1 ve Gen-2 platform karşılaştırması.">Gen-1 vs. Gen-2 platform comparison.</h2>
+      <p style="margin-block-end: 44px;" data-i18n-en="Evaluate buyer stage, workshop footprint, mechanical drive architecture, typical workloads, and long-term scale-up paths before moving into individual technical specifications." data-i18n-tr="Tekil teknik şartnamelere geçmeden önce alıcı aşamasını, atölye yerleşimini, mekanik tahrik mimarisini, tipik iş yüklerini ve uzun vadeli büyüme yolunu karşılaştırın.">Evaluate buyer stage, workshop footprint, mechanical drive architecture, typical workloads, and long-term scale-up paths before moving into individual technical specifications.</p>
+
+      <div tabindex="0" role="region" aria-labelledby="comparison-caption" class="dfx-table-wrapper">
+        <table class="dfx-table">
+          <caption id="comparison-caption" data-i18n-en="Ducofex Gen-1 vs. Gen-2 CNC System Matrix" data-i18n-tr="Ducofex Gen-1 ve Gen-2 CNC Sistem Karşılaştırma Tablosu">Ducofex Gen-1 vs. Gen-2 CNC System Matrix</caption>
+          <thead>
+            <tr>
+              <th scope="col" data-i18n-en="Evaluation Criterion" data-i18n-tr="Değerlendirme Kriteri">Evaluation Criterion</th>
+              <th scope="col" data-i18n-en="Ducofex Gen-1 (Workshop)" data-i18n-tr="Ducofex Gen-1 (Atölye)">Ducofex Gen-1 (Workshop)</th>
+              <th scope="col" data-i18n-en="Ducofex Gen-2 (Production)" data-i18n-tr="Ducofex Gen-2 (Üretim)">Ducofex Gen-2 (Production)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row" data-i18n-en="Buyer Stage" data-i18n-tr="Alıcı Aşaması">Buyer Stage</th>
+              <td data-col-label="Gen-1" data-i18n-en="First commercial CNC acquisition; transitioning from outsourced machining or 3D printing into in-house subtractive fabrication." data-i18n-tr="İlk ticari CNC yatırımı; dış fason işlemeden veya yalnızca 3D baskıdan kurum içi talaşlı imalata geçiş aşaması.">First commercial CNC acquisition; transitioning from outsourced machining or 3D printing into in-house subtractive fabrication.</td>
+              <td data-col-label="Gen-2" data-i18n-en="Established machining demand; scaling throughput, repeatability, and commercial delivery capacity." data-i18n-tr="Kanıtlanmış işleme talebi; üretim kapasitesini, tekrarlanabilirliği ve ticari teslimat hızını ölçekleme aşaması.">Established machining demand; scaling throughput, repeatability, and commercial delivery capacity.</td>
+            </tr>
+            <tr>
+              <th scope="row" data-i18n-en="Ideal Workshop Profile" data-i18n-tr="İdeal Atölye Profili">Ideal Workshop Profile</th>
+              <td data-col-label="Gen-1" data-i18n-en="R&amp;D studios, engineering labs, custom makerspaces, and compact workshops requiring clean, low-noise enclosed operation." data-i18n-tr="Temiz, kapalı ve kompakt çalışma gerektiren Ar-Ge stüdyoları, mühendislik laboratuvarları ve butik üretim atölyeleri.">R&amp;D studios, engineering labs, custom makerspaces, and compact workshops requiring clean, low-noise enclosed operation.</td>
+              <td data-col-label="Gen-2" data-i18n-en="Production-focused fabrication shops, industrial suppliers, and multi-shift technical manufacturing cells." data-i18n-tr="Üretim odaklı imalat atölyeleri, endüstriyel yan sanayi tedarikçileri ve çok vardiyalı teknik üretim hücreleri.">Production-focused fabrication shops, industrial suppliers, and multi-shift technical manufacturing cells.</td>
+            </tr>
+            <tr>
+              <th scope="row" data-i18n-en="Typical Workloads" data-i18n-tr="Tipik İş Yükleri">Typical Workloads</th>
+              <td data-col-label="Gen-1" data-i18n-en="Functional prototypes, UAV/robotics structural brackets, custom jigs, fixtures, and short-run precision batches." data-i18n-tr="Fonksiyonel prototipler, İHA/robotik yapısal bağlantı parçaları, özel aparatlar, fikstürler ve kısa seri üretimler.">Functional prototypes, UAV/robotics structural brackets, custom jigs, fixtures, and short-run precision batches.</td>
+              <td data-col-label="Gen-2" data-i18n-en="Repeatable batch production runs, heavier material removal schedules, and contract fabrication deliverables." data-i18n-tr="Tekrarlanabilir seri parça üretimi, daha yüksek talaş kaldırma programları ve sözleşmeli imalat teslimatları.">Repeatable batch production runs, heavier material removal schedules, and contract fabrication deliverables.</td>
+            </tr>
+            <tr>
+              <th scope="row" data-i18n-en="Motion &amp; Drive Architecture" data-i18n-tr="Hareket ve Tahrik Mimarisi">Motion &amp; Drive Architecture</th>
+              <td data-col-label="Gen-1" data-i18n-en="Ball-screw and linear guideway axes eliminating belt stretch, paired with high-torque workshop stepper drive stages." data-i18n-tr="Kayış esnemesini ortadan kaldıran vidalı mil ve lineer ray-araba eksenler ile yüksek torklu atölye sınıfı motor sürücüleri.">Ball-screw and linear guideway axes eliminating belt stretch, paired with high-torque workshop stepper drive stages.</td>
+              <td data-col-label="Gen-2" data-i18n-en="Heavy-duty ball-screw and precision linear guideway assemblies tuned for sustained cutting reaction forces." data-i18n-tr="Sürekli kesme tepki kuvvetlerine göre güçlendirilmiş ağır hizmet vidalı mil ve hassas lineer kızak yataklaması.">Heavy-duty ball-screw and precision linear guideway assemblies tuned for sustained cutting reaction forces.</td>
+            </tr>
+            <tr>
+              <th scope="row" data-i18n-en="Containment &amp; Safety" data-i18n-tr="Kabin ve Güvenlik">Containment &amp; Safety</th>
+              <td data-col-label="Gen-1" data-i18n-en="Dual-layer acrylic chamber, sloped chip/coolant filtration tray, isolated electronics cavity, local sensor telemetry, and cabinet fire-suppression module." data-i18n-tr="Çift katmanlı akrilik hazne, eğimli talaş/yağ filtrasyon tepsisi, yalıtılmış elektronik boşluğu, sensör telemetrisi ve dahili yangın söndürme modülü.">Dual-layer acrylic chamber, sloped chip/coolant filtration tray, isolated electronics cavity, local sensor telemetry, and cabinet fire-suppression module.</td>
+              <td data-col-label="Gen-2" data-i18n-en="Industrial-duty dual-layer containment, continuous coolant recirculation pump filtration, local-network camera/thermal telemetry, and active fire suppression." data-i18n-tr="Endüstriyel çift katmanlı kabin, kesintisiz soğutma sıvısı devirdaim filtrasyonu, yerel ağ kamera/termal telemetrisi ve aktif yangın söndürme.">Industrial-duty dual-layer containment, continuous coolant recirculation pump filtration, local-network camera/thermal telemetry, and active fire suppression.</td>
+            </tr>
+            <tr>
+              <th scope="row" data-i18n-en="Working Envelope &amp; Power" data-i18n-tr="Çalışma Hacmi ve Güç">Working Envelope &amp; Power</th>
+              <td data-col-label="Gen-1"><span class="dfx-owner-input" data-edit-id="machines.comp_gen1_spec" data-i18n-en="[OWNER INPUT: Gen-1 Working Area &amp; Spindle kW]" data-i18n-tr="[SAHİP GİRİŞİ: Gen-1 Çalışma Alanı ve Spindle kW]">[OWNER INPUT: Gen-1 Working Area &amp; Spindle kW]</span></td>
+              <td data-col-label="Gen-2"><span class="dfx-owner-input" data-edit-id="machines.comp_gen2_spec" data-i18n-en="[OWNER INPUT: Gen-2 Working Area &amp; Spindle kW]" data-i18n-tr="[SAHİP GİRİŞİ: Gen-2 Çalışma Alanı ve Spindle kW]">[OWNER INPUT: Gen-2 Working Area &amp; Spindle kW]</span></td>
+            </tr>
+            <tr>
+              <th scope="row" data-i18n-en="Scale-Up Path" data-i18n-tr="Ölçeklenme Yolu">Scale-Up Path</th>
+              <td data-col-label="Gen-1" data-i18n-en="Validate products and train operators on Gen-1, then add Gen-2 for volume runs while keeping Gen-1 dedicated to rapid R&amp;D setups." data-i18n-tr="Ürünleri doğrulayıp operatörleri Gen-1’de yetiştirin; hacim arttığında seri işler için Gen-2 ekleyip Gen-1’i hızlı Ar-Ge hücresi olarak koruyun.">Validate products and train operators on Gen-1, then add Gen-2 for volume runs while keeping Gen-1 dedicated to rapid R&amp;D setups.</td>
+              <td data-col-label="Gen-2" data-i18n-en="Expand multi-machine production cells and integrate hybrid additive fixtures or custom automation partnerships with Ducofex." data-i18n-tr="Çoklu makine üretim hücrelerine genişleyin ve Ducofex ile hibrit katmanlı aparat veya özel otomasyon ortaklıkları kurun.">Expand multi-machine production cells and integrate hybrid additive fixtures or custom automation partnerships with Ducofex.</td>
+            </tr>
+          </tbody>
+        </table>
       </div>
     </div>
   </section>
 
-  <section class="ducofex-section" style="padding-top:0;">
-    <div class="container">
-      <div class="ducofex-card" style="padding:46px;">
-        <div class="row" style="row-gap:38px;">
-          <div class="col-md-7" style="padding-right:34px;">
-            <h2 data-i18n-tr="Satın alma, destek ve sonraki adım" data-i18n-en="Buying, support, and the next step">Satın alma, destek ve sonraki adım</h2>
-            <p data-i18n-tr="Bu sayfa karar vermeniz için tasarlandı. Sahte sepet akışları yok: doğru platformu seçin, gereksinimleri konuşun ve doğrudan teklif görüşmesine geçin." data-i18n-en="This page is designed to help you decide. No fake cart flows: choose the right platform, discuss requirements, and move straight into a quote conversation.">Bu sayfa karar vermeniz için tasarlandı. Sahte sepet akışları yok: doğru platformu seçin, gereksinimleri konuşun ve doğrudan teklif görüşmesine geçin.</p>
-            <ul class="ducofex-spec-list" style="margin-top:26px;">
-              <li>
-                <span class="ducofex-spec-label" data-i18n-tr="Güven yaklaşımı" data-i18n-en="Trust approach">Güven yaklaşımı</span>
-                <span class="ducofex-spec-value" data-i18n-tr="Şeffaf konumlandırma, gerçek satış görüşmesi, net sonraki adım" data-i18n-en="Clear positioning, real sales discussion, clear next step">Şeffaf konumlandırma, gerçek satış görüşmesi, net sonraki adım</span>
-              </li>
-              <li>
-                <span class="ducofex-spec-label" data-i18n-tr="Büyüme yolu" data-i18n-en="Growth path">Büyüme yolu</span>
-                <span class="ducofex-spec-value" data-i18n-tr="Makineden sonra servisler, modeller ve yazılım bağlantılı araçlar" data-i18n-en="Beyond machines: services, models, and software-linked tools">Makineden sonra servisler, modeller ve yazılım bağlantılı araçlar</span>
-              </li>
-              <li>
-                <span class="ducofex-spec-label" data-i18n-tr="Özel ihtiyaç" data-i18n-en="Custom needs">Özel ihtiyaç</span>
-                <span class="ducofex-spec-value" data-i18n-tr="Ürün, ortaklık veya erken aşama iş birliği arasında ise sizi doğru şekilde yönlendiririz" data-i18n-en="If you span product, partnership, or early-stage collaboration, we will route you correctly">Ürün, ortaklık veya erken aşama iş birliği arasında ise sizi doğru şekilde yönlendiririz</span>
-              </li>
-            </ul>
+  <section class="dfx-section" id="faq">
+  <div class="dfx-container dfx-split">
+    <div class="dfx-split-sticky">
+      <span class="dfx-eyebrow" data-i18n-en="Buyer FAQ" data-i18n-tr="Sıkça Sorulan Sorular">Buyer FAQ</span>
+      <h2 data-edit-id="faq.heading" data-i18n-en="Frequently asked questions about Ducofex CNC platforms." data-i18n-tr="Ducofex CNC platformları hakkında sıkça sorulan sorular.">Frequently asked questions about Ducofex CNC platforms.</h2>
+      <p class="dfx-split-intro" data-edit-id="faq.intro" data-i18n-en="Straight answers on workload fit, engineering consultation, scaling from Gen-1 to Gen-2, and custom workshop requirements." data-i18n-tr="İş yükü uyumu, mühendislik danışmanlığı, Gen-1’den Gen-2’ye ölçeklenme ve özel atölye talepleri hakkında net yanıtlar.">Straight answers on workload fit, engineering consultation, scaling from Gen-1 to Gen-2, and custom workshop requirements.</p>
+    </div>
+    <div class="dfx-faq-list" data-anime-group>
+      <details class="dfx-faq-item">
+          <summary><span data-edit-id="faq.m1.q" data-i18n-en="How do I decide between the Ducofex Gen-1 and Gen-2 CNC platforms?" data-i18n-tr="Ducofex Gen-1 ile Gen-2 CNC platformları arasında nasıl karar vermeliyim?">How do I decide between the Ducofex Gen-1 and Gen-2 CNC platforms?</span></summary>
+          <div class="dfx-faq-answer">
+            <p data-edit-id="faq.m1.a" data-i18n-en="Choose Gen-1 if you need a compact, enclosed first CNC system for prototyping, R&amp;D fixtures, education, or short-run custom parts. Choose Gen-2 if your team runs repeatable batch production, heavier cutting schedules, or delivery-bound client manufacturing." data-i18n-tr="Prototipleme, Ar-Ge aparatları, eğitim veya kısa seri özel parçalar için kompakt ve kapalı bir ilk CNC sistemine ihtiyacınız varsa Gen-1’i seçin. Ekibiniz tekrarlanabilir seri üretim, yoğun kesme takvimleri veya termin taahhütlü müşteri işleri yürütüyorsa Gen-2 doğru tercihtir.">Choose Gen-1 if you need a compact, enclosed first CNC system for prototyping, R&amp;D fixtures, education, or short-run custom parts. Choose Gen-2 if your team runs repeatable batch production, heavier cutting schedules, or delivery-bound client manufacturing.</p>
           </div>
-          <div class="col-md-5" style="padding-left:34px; border-left:1px solid rgba(141,164,204,.12);">
-            <div style="padding:28px; border:1px solid rgba(141,164,204,.16); border-radius:18px; background:rgba(255,255,255,.02);">
-              <h3 data-i18n-tr="Bir görüşme başlatın" data-i18n-en="Start a conversation">Bir görüşme başlatın</h3>
-              <p data-i18n-tr="Ne üretmek istediğinizi, takvimi ve atölye koşullarını paylaşın. Size en hızlı doğru yolu önerelim." data-i18n-en="Share what you want to produce, your timeline, and shop constraints. We will recommend the fastest correct path.">Ne üretmek istediğinizi, takvimi ve atölye koşullarını paylaşın. Size en hızlı doğru yolu önerelim.</p>
-              <div style="display:flex; flex-direction:column; gap:14px; margin-top:22px;">
-                <a class="ducofex-btn" href="contact-us.html" data-i18n-tr="Teklif iste" data-i18n-en="Request a quote">Teklif iste</a>
-                <a class="ducofex-btn-secondary" href="partners.html" data-i18n-tr="İş ortaklığı seçenekleri" data-i18n-en="Partnership options">İş ortaklığı seçenekleri</a>
-              </div>
-            </div>
+        </details><details class="dfx-faq-item">
+          <summary><span data-edit-id="faq.m2.q" data-i18n-en="How does the quoting and consultation process work at Ducofex Industries?" data-i18n-tr="Ducofex Industries’de tekliflendirme ve teknik danışmanlık süreci nasıl işler?">How does the quoting and consultation process work at Ducofex Industries?</span></summary>
+          <div class="dfx-faq-answer">
+            <p data-edit-id="faq.m2.a" data-i18n-en="Every machine inquiry starts with a technical workload review rather than an automated cart. Send your target materials, typical part dimensions, tolerances, and facility constraints via our contact page, and our engineering team recommends the exact Gen-1 or Gen-2 configuration and lead-time proposal." data-i18n-tr="Her makine talebi otomatik bir sepet akışı yerine teknik iş yükü analiziyle başlar. Hedef malzemelerinizi, tipik parça ölçülerinizi, tolerans beklentinizi ve atölye koşullarınızı iletişim sayfamızdan ilettiğinizde mühendislik ekibimiz doğru Gen-1 veya Gen-2 konfigürasyonunu ve termin teklifini sunar.">Every machine inquiry starts with a technical workload review rather than an automated cart. Send your target materials, typical part dimensions, tolerances, and facility constraints via our contact page, and our engineering team recommends the exact Gen-1 or Gen-2 configuration and lead-time proposal.</p>
           </div>
+        </details><details class="dfx-faq-item">
+          <summary><span data-edit-id="faq.m3.q" data-i18n-en="Is there a structured upgrade path if we start on Gen-1 and scale to Gen-2 later?" data-i18n-tr="Gen-1 ile başlayıp ileride Gen-2’ye geçmek istediğimizde net bir yükseltme yolu var mı?">Is there a structured upgrade path if we start on Gen-1 and scale to Gen-2 later?</span></summary>
+          <div class="dfx-faq-answer">
+            <p data-edit-id="faq.m3.a" data-i18n-en="Yes. Both platforms share Ducofex’s GRBL-compatible motion control philosophy, dual-layer containment approach, and CAM workflow conventions—allowing operators trained on Gen-1 to transition into Gen-2 batch production while retaining Gen-1 as a dedicated prototyping cell." data-i18n-tr="Evet. Her iki platform da Ducofex’in GRBL uyumlu hareket kontrol felsefesini, çift katmanlı kapalı kabin yaklaşımını ve CAM iş akışı standartlarını paylaşır; böylece Gen-1 üzerinde yetişen operatörler Gen-1’i özel prototip hücresi olarak korurken Gen-2 seri üretimine zahmetsizce geçebilir.">Yes. Both platforms share Ducofex’s GRBL-compatible motion control philosophy, dual-layer containment approach, and CAM workflow conventions—allowing operators trained on Gen-1 to transition into Gen-2 batch production while retaining Gen-1 as a dedicated prototyping cell.</p>
+          </div>
+        </details><details class="dfx-faq-item">
+          <summary><span data-edit-id="faq.m4.q" data-i18n-en="Can Ducofex accommodate custom workholding, enclosure sensors, or partner integrations?" data-i18n-tr="Ducofex özel bağlama aparatları, kabin sensörleri veya kurumsal entegrasyon taleplerini destekliyor mu?">Can Ducofex accommodate custom workholding, enclosure sensors, or partner integrations?</span></summary>
+          <div class="dfx-faq-answer">
+            <p data-edit-id="faq.m4.a" data-i18n-en="Yes. Because we design our mechanical enclosures, ball-screw stages, and local-network sensor modules in-house in Istanbul, we evaluate custom workholding, specialized filtration, and distributor or OEM partnership requests directly during consultation." data-i18n-tr="Evet. Mekanik kabinlerimizi, vidalı mil eksenlerimizi ve yerel ağ sensör modüllerimizi İstanbul’da kendi bünyemizde geliştirdiğimiz için özel bağlama çözümleri, filtrasyon uyarlamaları ve distribütörlük veya OEM iş birliği taleplerini doğrudan görüşme aşamasında değerlendiriyoruz.">Yes. Because we design our mechanical enclosures, ball-screw stages, and local-network sensor modules in-house in Istanbul, we evaluate custom workholding, specialized filtration, and distributor or OEM partnership requests directly during consultation.</p>
+          </div>
+        </details>
+    </div>
+  </div>
+</section>
+
+  <section class="dfx-section--tight">
+    <div class="dfx-container dfx-split">
+      <div>
+        <h2 data-i18n-en="Need an engineering fit recommendation?" data-i18n-tr="Mühendislik uygunluk önerisine mi ihtiyacınız var?">Need an engineering fit recommendation?</h2>
+      </div>
+      <div>
+        <p data-i18n-en="Share your target stock materials, tolerances, and monthly part volume. We will advise honestly whether Gen-1, Gen-2, or a custom partnership scope fits best." data-i18n-tr="İşleyeceğiniz malzeme türlerini, tolerans beklentinizi ve aylık parça hacminizi paylaşın; Gen-1, Gen-2 veya özel bir iş birliği kapsamından hangisinin doğru olduğunu şeffafça önerelim.">Share your target stock materials, tolerances, and monthly part volume. We will advise honestly whether Gen-1, Gen-2, or a custom partnership scope fits best.</p>
+        <div class="dfx-actions">
+          <a class="dfx-btn" href="contact-us.html" data-i18n-en="Request CNC Consultation" data-i18n-tr="CNC Danışmanlığı İste">Request CNC Consultation</a>
+          <a class="dfx-btn-secondary" href="printing-3d.html" data-i18n-en="Explore Hybrid 3D Printing R&amp;D" data-i18n-tr="Hibrit 3D Baskı Ar-Ge’sini İncele">Explore Hybrid 3D Printing R&amp;D</a>
         </div>
       </div>
     </div>
   </section>
-
-  <footer class="footer-2 ducofex-shell">
-    <div class="container">
-      <div class="lib-copyrights">
-        <p data-i18n-tr="Ducofex Industries, CNC sistemleri ve yeni nesil üretim çözümleri geliştirir." data-i18n-en="Ducofex Industries builds CNC systems and next-generation fabrication solutions.">Ducofex Industries, CNC sistemleri ve yeni nesil üretim çözümleri geliştirir.</p>
-        <div class="social-icon">
-          <ul>
-            <li><a href="https://www.instagram.com/ducofex" title="Instagram"><i class="fa fa-instagram"></i></a></li>
-            <li><a href="https://www.youtube.com/@Ducofex" title="YouTube" target="_blank" rel="noopener"><i class="fa fa-youtube-play"></i></a></li>
-            <li><a href="mailto:info@ducofex.com" title="Email"><i class="fa fa-envelope"></i></a></li>
-          </ul>
-        </div>
+</main>
+<footer class="dfx-footer">
+  <div class="dfx-container">
+    <div class="dfx-footer-grid">
+      <div class="dfx-footer-brand">
+        <a href="/" aria-label="Ducofex Industries Home">
+          <img src="images/brand/ducofex-transparent.png" alt="Ducofex Industries" width="132" height="50" loading="lazy" decoding="async">
+        </a>
+        <p data-edit-id="global.footer_tagline" data-i18n-en="Polymathic R&amp;D and manufacturing studio engineering rigid CNC platforms, tactical wildfire-response UAVs, offline cultural Edge AI, and cryptographic software in Istanbul." data-i18n-tr="İstanbul merkezli; rijit CNC platformları, taktik yangınla mücadele İHA sistemleri, çevrimdışı kültürel Edge AI ve kriptografik yazılım geliştiren polimatik Ar-Ge ve imalat stüdyosu.">Polymathic R&amp;D and manufacturing studio engineering rigid CNC platforms, tactical wildfire-response UAVs, offline cultural Edge AI, and cryptographic software in Istanbul.</p>
       </div>
-      <div class="back-to-top">
-        <a href="#top"><i class="fa fa-angle-up"></i></a>
+
+      <div>
+        <span class="dfx-footer-heading" data-i18n-en="CNC Platforms" data-i18n-tr="CNC Platformları">CNC Platforms</span>
+        <ul class="dfx-footer-list" role="list">
+          <li><a href="machines.html" data-i18n-en="CNC Machine Catalog" data-i18n-tr="CNC Makine Kataloğu">CNC Machine Catalog</a></li>
+          <li><a href="gen-1.html" data-i18n-en="Gen-1 Workshop CNC" data-i18n-tr="Gen-1 Atölye CNC">Gen-1 Workshop CNC</a></li>
+          <li><a href="gen-2.html" data-i18n-en="Gen-2 Production CNC" data-i18n-tr="Gen-2 Üretim CNC">Gen-2 Production CNC</a></li>
+          <li><a href="machines.html#machine-comparison" data-i18n-en="Gen-1 vs. Gen-2 Comparison" data-i18n-tr="Gen-1 ve Gen-2 Karşılaştırma">Gen-1 vs. Gen-2 Comparison</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <span class="dfx-footer-heading" data-i18n-en="Ecosystem &amp; R&amp;D" data-i18n-tr="Ekosistem ve Ar-Ge">Ecosystem &amp; R&amp;D</span>
+        <ul class="dfx-footer-list" role="list">
+          <li><a href="printing-3d.html" data-i18n-en="Industrial 3D Printing" data-i18n-tr="Endüstriyel 3D Baskı">Industrial 3D Printing</a></li>
+          <li><a href="printable-models.html" data-i18n-en="Printable 3D CAD Models" data-i18n-tr="Basılabilir 3D CAD Modeller">Printable 3D CAD Models</a></li>
+          <li><a href="lokumai.html" data-i18n-en="LokumAI Edge Kiosk" data-i18n-tr="LokumAI Uç Yapay Zekâ">LokumAI Edge Kiosk</a></li>
+          <li><a href="about-us.html" data-i18n-en="Vision, Aviation &amp; Roadmap" data-i18n-tr="Vizyon, Havacılık ve Yol Haritası">Vision, Aviation &amp; Roadmap</a></li>
+          <li><a href="partners.html" data-i18n-en="Strategic Partnerships" data-i18n-tr="Stratejik İş Ortaklıkları">Strategic Partnerships</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <span class="dfx-footer-heading" data-i18n-en="Direct Channels" data-i18n-tr="Doğrudan İletişim">Direct Channels</span>
+        <ul class="dfx-footer-list" role="list">
+          <li><a href="mailto:info@ducofex.com" data-global-social="email">info@ducofex.com</a></li>
+          <li><a href="https://www.instagram.com/ducofex" target="_blank" rel="noopener" data-global-social="instagram">Instagram (@ducofex)</a></li>
+          <li><a href="https://www.youtube.com/@Ducofex" target="_blank" rel="noopener" data-global-social="youtube">YouTube (@Ducofex)</a></li>
+          <li><a href="contact-us.html" data-i18n-en="Quotes &amp; Social Directory" data-i18n-tr="Teklif ve Sosyal Medya Dizini">Quotes &amp; Social Directory</a></li>
+        </ul>
       </div>
     </div>
-  </footer>
-</div>
-<script src="js/jquery.min.js"></script>
-<script src="js/bootstrap.min.js"></script>
-<script src="js/dl-menu/modernizr.custom.js"></script>
-<script src="js/dl-menu/jquery.dlmenu.js"></script>
-<script src="js/ducofex-i18n.js"></script>
-<script src="js/functions.js"></script>
+
+    <div class="dfx-footer-bottom">
+      <span data-i18n-en="© 2026 Ducofex Industries. Istanbul, Türkiye. All rights reserved." data-i18n-tr="© 2026 Ducofex Industries. İstanbul, Türkiye. Tüm hakları saklıdır.">© 2026 Ducofex Industries. Istanbul, Türkiye. All rights reserved.</span>
+      <span data-i18n-en="Mechanical Engineering · Tactical Aviation · Edge Intelligence" data-i18n-tr="Mekanik Mühendislik · Taktik Havacılık · Uç Yapay Zekâ">Mechanical Engineering · Tactical Aviation · Edge Intelligence</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/vendor/anime.min.js" defer></script>
+<script src="js/ducofex-i18n.js" defer></script>
+<script src="js/ducofex-motion.js" defer></script>
 </body>
 </html>

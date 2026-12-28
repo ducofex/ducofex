@@ -10,3 +10,7 @@ Desktop.ini
 *.swo
 .idea/
 .vscode/
+
+# Web Admin runtime storage (password hash, rate-limit state, live overrides, backups)
+shared/web/website_v1/Option1/admin/storage/*.json
+shared/web/website_v1/Option1/admin/storage/backups/
