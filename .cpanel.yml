@@ -1,9 +1,0 @@
----
-deployment:
-  tasks:
-    - export DEPLOYPATH=$HOME/public_html/
-    - mkdir -p $DEPLOYPATH/admin/storage
-    - /usr/bin/rsync -av --delete --exclude '.git' --exclude '.DS_Store' --exclude '.cpanel.yml' --exclude 'admin/storage/' shared/web/website_v1/Option1/ $DEPLOYPATH
-    - chmod 644 $DEPLOYPATH/.htaccess $DEPLOYPATH/robots.txt $DEPLOYPATH/sitemap.xml
-    - chmod 700 $DEPLOYPATH/admin/storage
-    - if [ -f "$DEPLOYPATH/admin/cli-reapply.php" ]; then php "$DEPLOYPATH/admin/cli-reapply.php" || true; fi
